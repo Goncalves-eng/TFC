@@ -1,0 +1,282 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{chissingui2023}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{4}{}{%
+        {{hash=24fdc3d7ccedb3a9a49e2d8451de5d21}{%
+           family={Chissingui},
+           familyi={C\bibinitperiod},
+           given={Hélder\bibnamedelima João},
+           giveni={H\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=0c35582f1c5aabe5af52f87eaa81c2ec}{%
+           family={Pérez},
+           familyi={P\bibinitperiod},
+           given={Nayma\bibnamedelima Cepero},
+           giveni={N\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=03d49f6c6b360705e6de5117959200f5}{%
+           family={Humberto},
+           familyi={H\bibinitperiod},
+           given={D},
+           giveni={D\bibinitperiod}}}%
+        {{hash=06c274c389bca85414163bd78f528e2b}{%
+           family={Espino},
+           familyi={E\bibinitperiod},
+           given={Mailyn\bibnamedelima Moreno},
+           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{b7f2dfdabd52526a7c78377ec90ce5e7}
+      \strng{fullhash}{449bf6676b87dd8737bf4c67d3fe654f}
+      \strng{fullhashraw}{449bf6676b87dd8737bf4c67d3fe654f}
+      \strng{bibnamehash}{449bf6676b87dd8737bf4c67d3fe654f}
+      \strng{authorbibnamehash}{449bf6676b87dd8737bf4c67d3fe654f}
+      \strng{authornamehash}{b7f2dfdabd52526a7c78377ec90ce5e7}
+      \strng{authorfullhash}{449bf6676b87dd8737bf4c67d3fe654f}
+      \strng{authorfullhashraw}{449bf6676b87dd8737bf4c67d3fe654f}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Revista Cubana de Transformación Digital}
+      \field{number}{1}
+      \field{title}{Multiclasificador homogéneo para detección de Bots en el comercio electrónico}
+      \field{volume}{4}
+      \field{year}{2023}
+      \field{pages}{e200\bibrangedash e200}
+      \range{pages}{-1}
+    \endentry
+    \entry{pardo2023detection}{inproceedings}{}{}
+      \name{author}{5}{}{%
+        {{hash=23365d893ce83eb849986ef47035a54c}{%
+           family={Pardo\bibnamedelima Echevarría},
+           familyi={P\bibinitperiod\bibinitdelim E\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod}}}%
+        {{hash=83e356d6947d544e86edd814f429ef69}{%
+           family={Cepero-Perez},
+           familyi={C\bibinithyphendelim P\bibinitperiod},
+           given={Nayma},
+           giveni={N\bibinitperiod}}}%
+        {{hash=b10017592114e930eb544662b8b9d64c}{%
+           family={Moreno-Espino},
+           familyi={M\bibinithyphendelim E\bibinitperiod},
+           given={Mailyn},
+           giveni={M\bibinitperiod}}}%
+        {{hash=e72739e6e2171db7501ff521291d7e80}{%
+           family={Chissingui},
+           familyi={C\bibinitperiod},
+           given={Helder\bibnamedelima J},
+           giveni={H\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=311b3bb624aa1bf2c32fa05adb3e60d9}{%
+           family={Díaz-Pando},
+           familyi={D\bibinithyphendelim P\bibinitperiod},
+           given={Humberto},
+           giveni={H\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{539c73c78e1b74ee58d5f4afe448351b}
+      \strng{fullhash}{f1c592c664fae08879045d2454136a75}
+      \strng{fullhashraw}{f1c592c664fae08879045d2454136a75}
+      \strng{bibnamehash}{f1c592c664fae08879045d2454136a75}
+      \strng{authorbibnamehash}{f1c592c664fae08879045d2454136a75}
+      \strng{authornamehash}{539c73c78e1b74ee58d5f4afe448351b}
+      \strng{authorfullhash}{f1c592c664fae08879045d2454136a75}
+      \strng{authorfullhashraw}{f1c592c664fae08879045d2454136a75}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{International Workshop on Artificial Intelligence and Pattern Recognition}
+      \field{title}{Detection of Malicious Bots Using a Proactive Supervised Classification Approach}
+      \field{year}{2023}
+      \field{pages}{297\bibrangedash 309}
+      \range{pages}{13}
+    \endentry
+    \entry{kn:Tha01}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=184271442f932ccfab4a15f638277821}{%
+           family={Tham},
+           familyi={T\bibinitperiod},
+           given={Ming},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{184271442f932ccfab4a15f638277821}
+      \strng{fullhash}{184271442f932ccfab4a15f638277821}
+      \strng{fullhashraw}{184271442f932ccfab4a15f638277821}
+      \strng{bibnamehash}{184271442f932ccfab4a15f638277821}
+      \strng{authorbibnamehash}{184271442f932ccfab4a15f638277821}
+      \strng{authornamehash}{184271442f932ccfab4a15f638277821}
+      \strng{authorfullhash}{184271442f932ccfab4a15f638277821}
+      \strng{authorfullhashraw}{184271442f932ccfab4a15f638277821}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{maio}
+      \field{note}{University of Newcastle Upon Tyne. Disponível em \url{http://lorien.ncl.ac.uk/ming/dept/Tips/writing/thesis/thesis-intro.htm}}
+      \field{title}{Writing Research Theses or Dissertations}
+      \field{year}{2001}
+    \endentry
+    \entry{kn:PP05}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=99ed657b1c45e5125fc32a35d2f70d50}{%
+           family={Philips},
+           familyi={P\bibinitperiod},
+           given={Estelle\bibnamedelima M.},
+           giveni={E\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=11957edd54d570f15012fd922d5bf848}{%
+           family={Pugh},
+           familyi={P\bibinitperiod},
+           given={Derek\bibnamedelima S.},
+           giveni={D\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Open University Press}%
+      }
+      \strng{namehash}{f6ccc500b4f61aefc243c0822107908c}
+      \strng{fullhash}{f6ccc500b4f61aefc243c0822107908c}
+      \strng{fullhashraw}{f6ccc500b4f61aefc243c0822107908c}
+      \strng{bibnamehash}{f6ccc500b4f61aefc243c0822107908c}
+      \strng{authorbibnamehash}{f6ccc500b4f61aefc243c0822107908c}
+      \strng{authornamehash}{f6ccc500b4f61aefc243c0822107908c}
+      \strng{authorfullhash}{f6ccc500b4f61aefc243c0822107908c}
+      \strng{authorfullhashraw}{f6ccc500b4f61aefc243c0822107908c}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{{F}ourth}
+      \field{isbn}{0-335-21684-6}
+      \field{title}{How to Get a {PhD}}
+      \field{year}{2005}
+    \endentry
+    \entry{kn:MVL06-xata}{inproceedings}{}{}
+      \name{author}{3}{}{%
+        {{hash=d3e645908515756fcdb8578e9b2f0746}{%
+           family={Marinho},
+           familyi={M\bibinitperiod},
+           given={Filipe},
+           giveni={F\bibinitperiod}}}%
+        {{hash=4945c0bce62c34582d4d1de7258219cf}{%
+           family={Viegas},
+           familyi={V\bibinitperiod},
+           given={Paulo},
+           giveni={P\bibinitperiod}}}%
+        {{hash=055799e01cf95a2b1adb28a54ebf007c}{%
+           family={Lopes},
+           familyi={L\bibinitperiod},
+           given={J.\bibnamedelimi Correia},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \name{editor}{3}{}{%
+        {{hash=fca6da351e334ed2d6a58be5cd9f3b10}{%
+           family={Ramalho},
+           familyi={R\bibinitperiod},
+           given={José\bibnamedelima Carlos},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=055799e01cf95a2b1adb28a54ebf007c}{%
+           family={Lopes},
+           familyi={L\bibinitperiod},
+           given={J.\bibnamedelimi Correia},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=01188f57f60f4bb65f5df587c318add4}{%
+           family={Simões},
+           familyi={S\bibinitperiod},
+           given={Alberto},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Universidade do Minho}%
+      }
+      \strng{namehash}{ba271dcc5a74796d3c6c0ade7cdedf89}
+      \strng{fullhash}{d2e360af04fb376089900a64cb65918c}
+      \strng{fullhashraw}{d2e360af04fb376089900a64cb65918c}
+      \strng{bibnamehash}{d2e360af04fb376089900a64cb65918c}
+      \strng{authorbibnamehash}{d2e360af04fb376089900a64cb65918c}
+      \strng{authornamehash}{ba271dcc5a74796d3c6c0ade7cdedf89}
+      \strng{authorfullhash}{d2e360af04fb376089900a64cb65918c}
+      \strng{authorfullhashraw}{d2e360af04fb376089900a64cb65918c}
+      \strng{editorbibnamehash}{1e4be6b5aabf8490d8fd94be1515a37e}
+      \strng{editornamehash}{f94d9018d2a3c5d7b4b69b13610ffe0d}
+      \strng{editorfullhash}{1e4be6b5aabf8490d8fd94be1515a37e}
+      \strng{editorfullhashraw}{1e4be6b5aabf8490d8fd94be1515a37e}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{{XATA2006}, XML: Aplicações e Tecnologias Associadas (Portalege, 9 e 10 de Fevereiro de 2006)}
+      \field{title}{{SVG} na Visualização de Sinópticos}
+      \field{year}{2006}
+      \field{pages}{99\bibrangedash 112}
+      \range{pages}{14}
+    \endentry
+    \entry{kn:ZPMD97}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=253019289c3724fc6e4510151c44a68f}{%
+           family={Zukowski},
+           familyi={Z\bibinitperiod},
+           given={Debora\bibnamedelima J.},
+           giveni={D\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=b484b491c62e9b044de722e7b6aeb930}{%
+           family={Purakayastha},
+           familyi={P\bibinitperiod},
+           given={Apratim},
+           giveni={A\bibinitperiod}}}%
+        {{hash=3442942ed614458eda0ea596b58a5f51}{%
+           family={Mohindra},
+           familyi={M\bibinitperiod},
+           given={Ajay},
+           giveni={A\bibinitperiod}}}%
+        {{hash=242a753981a104ddf7bb25561f9e61f4}{%
+           family={Devarakonda},
+           familyi={D\bibinitperiod},
+           given={Murthy},
+           giveni={M\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Usenix Association}%
+      }
+      \strng{namehash}{a5d4c7acb604a7eeb75e59da2f852ba1}
+      \strng{fullhash}{a0024b14e6bf2e46d462a8ce7f0e05f8}
+      \strng{fullhashraw}{a0024b14e6bf2e46d462a8ce7f0e05f8}
+      \strng{bibnamehash}{a0024b14e6bf2e46d462a8ce7f0e05f8}
+      \strng{authorbibnamehash}{a0024b14e6bf2e46d462a8ce7f0e05f8}
+      \strng{authornamehash}{a5d4c7acb604a7eeb75e59da2f852ba1}
+      \strng{authorfullhash}{a0024b14e6bf2e46d462a8ce7f0e05f8}
+      \strng{authorfullhashraw}{a0024b14e6bf2e46d462a8ce7f0e05f8}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the Third Conference on Object-Oriented Technologies and Systems}
+      \field{month}{6}
+      \field{title}{Metis: A Thin-Client Application Framework}
+      \field{year}{1997}
+      \field{pages}{103\bibrangedash 114}
+      \range{pages}{12}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

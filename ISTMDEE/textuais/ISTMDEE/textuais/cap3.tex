@@ -1,0 +1,47 @@
+
+\chapter{Resultados e Discussão}
+
+\begin{itemize}
+	\item Elementos técnicos e metodológicos Deve tratar de incluir os elementos fundamentais para a aplicação  proposta.
+	\item Proposta de solução ao problema.
+	\item Resultados da aplicação da proposta de solução ao problema.
+\end{itemize}
+
+\newpage
+
+\begin{table}[ht]
+	\centering
+	\begin{threeparttable}
+		\caption{Desempenho dos modelos no treinamento}
+		\label{tab:desempenho:treino}
+		\begin{tabular}{lccccc}
+			\toprule
+			\multirow{2}{*}{Modelo}&\multirow{2}{*}{Épocas}&\multirow{2}{*}{Perdas}&\multirow{2}{*}{GN}&TA&\multirow{2}{*}{AC}\\
+			&&&&($.10^{-5}$)&\\
+			\toprule
+			CART&00&0.001&0.000&2.00&9.0\\
+			KNN&30&0.000&0.000&2.00&76.0\\
+			MALE&26&0.09&0.16&1.00&50.0\\
+			\bottomrule
+		\end{tabular}
+
+		\begin{tablenotes}
+			\footnotesize
+			\item AC - Acurácia
+			\item GN - Gradiente Normal
+			\item TA - Taxa de aprendizagem
+		\end{tablenotes}
+
+	\end{threeparttable}
+\end{table}
+
+
+\begin{figure}[htb!] %% preferably at bottom or top of column
+	\centering
+	\fbox{
+		\includegraphics[width=.5\linewidth]{figuras/comportamento}
+	}
+	\caption{Comportamento da acurácia durante os processos de treinamento e avaliação}\label{fig:comportamento}
+\end{figure}
+
+No treinamento, \revisao{foi possível aferir}, que os três modelos obtiveram resultados muito próximos, a variação também foi menor ou igual a 2\%. Bert e RoBERTa apresentam melhores resultados (ver \ref{fig:desempenho}). \gls{ecommerce}.

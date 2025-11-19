@@ -1,0 +1,109 @@
+
+\chapter{Metodologia}
+
+\begin{itemize}
+	\item Tipo de pesquisa.
+	\item  Critérios de selecção da população e a amostra
+	\item  Caracterização da amostra.
+	\item  Métodos técnicas e procedimentos utilizados.
+	\item  Diagnóstico do estado actual do problema
+\end{itemize}
+
+\newpage
+
+
+
+Descrição detalhada na \ref{fig:figura1} dos métodos, ferramentas e processos usados no estudo \citep{chissingui2023}.
+
+\begin{figure}[htb!]
+	\centering
+	\fbox{
+		\subfloat[Linear]{\includegraphics[scale=.7]{figuras/linear.pdf}
+			\label{fig:fig1a}}
+		\subfloat[Circular]{\includegraphics[scale=.7]{figuras/circular.pdf}
+			\label{fig:fig1b}}
+		\subfloat[Elíptica]{\includegraphics[scale=.7]{figuras/eliptica.pdf}
+			\label{fig:fig1c}}
+	}
+	\caption{Alguns tipos de polarização da onda electromagnética.}
+	\label{fig:figura1}
+\end{figure}
+
+
+
+Apresentação e interpretação dos resultados obtidos \citep{pardo2023detection}.
+
+
+
+\begin{table}[ht]
+	\centering
+	\begin{threeparttable}
+		\caption{Desempenho dos modelos no treinamento}
+		\label{tab:desempenho:treino}
+		\begin{tabular}{lccccc}
+			\toprule
+			\multirow{2}{*}{Modelo}&\multirow{2}{*}{Épocas}&\multirow{2}{*}{Perdas}&\multirow{2}{*}{GN}&TA&\multirow{2}{*}{AC}\\
+			&&&&($.10^{-5}$)&\\
+			\toprule
+			CART&00&0.001&0.000&2.00&9.0\\
+			KNN&30&0.000&0.000&2.00&76.0\\
+			MALE&26&0.09&0.16&1.00&50.0\\
+			\bottomrule
+		\end{tabular}
+
+		\begin{tablenotes}
+			\footnotesize
+			\item AC - Acurácia
+			\item GN - Gradiente Normal
+			\item TA - Taxa de aprendizagem
+		\end{tablenotes}
+
+	\end{threeparttable}
+\end{table}
+
+
+No treinamento, foi possível aferir como descrito em~\cite{kn:Tha01}, que os três modelos obtiveram resultados muito próximos, a variação também foi menor ou igual a 2\%. Bert e RoBERTa apresentam melhores resultados
+
+
+\section{Expressões usadas}
+Apresenta-se de seguida um exemplo de equação, completamente fora do contexto:
+\begin{eqnarray}
+CIF_1: \hspace*{5mm}F_0^j(a) &=& \frac{1}{2\pi \iota} \oint_{\gamma} \frac{F_0^j(z)}{z - a} dz\\
+CIF_2: \hspace*{5mm}F_1^j(a) &=& \frac{1}{2\pi \iota} \oint_{\gamma} \frac{F_0^j(x)}{x - a} dx \label{eq:cif}
+\end{eqnarray}
+
+Na Equação~\ref{eq:cif} lorem ipsum dolor sit amet, consectetuer
+adipiscing elit. Suspendisse tincidunt viverra elit. Donec tempus
+vulputate mauris. Donec arcu. Vestibulum condimentum porta
+justo. Curabitur ornare tincidunt lacus~\cite{kn:PP05,kn:MVL06-xata}.
+
+\subsection{Exemplo de Tabela}
+
+É apresentado na Tabela~\ref{tab:exemplo} um exemplo de tabela
+flutuante que deverá ficar no topo da página~\cite{kn:ZPMD97}.
+
+\begin{table}[t]
+  \centering
+  \caption{Tabela Exemplo}
+\begin{tabular}{|c|r@{.}lr@{.}lr@{.}l||r|}
+	\hline
+\multicolumn{8}{|c|}
+	{\rule[-3mm]{0mm}{8mm}Iteração $k$ de $f(x_n)$} \\
+\textbf{\em k}
+	& \multicolumn{2}{c}{$x_1^k$}
+	& \multicolumn{2}{c}{$x_2^k$}
+	& \multicolumn{2}{c||}{$x_3^k$}
+	& comentários \\ \hline \hline
+0   & -0&3                 & 0&6                 &  0&7   & - \\
+1   &  0&47102965 & 0&04883157 & -0&53345964  & $\delta<\epsilon$ \\
+2   &  0&49988691 & 0&00228830 & -0&52246185  & $\delta < \varepsilon$ \\
+3   &  0&49999976 & 0&00005380 & -0&523656   &   $N$ \\
+4   &  0&5                 & 0&00000307 & -0&52359743  & \\
+\vdots	& \multicolumn{2}{c}{\vdots}
+	& \multicolumn{2}{c}{$\ddots$}
+	& \multicolumn{2}{c||}{\vdots}  & \\
+7   &  0&5   & 0&0    & \textbf{-0}&\textbf{52359878}
+		 & $\delta<10^{-8}$ \\ \hline
+\end{tabular}
+  \label{tab:exemplo}
+\end{table}
